@@ -1,0 +1,24 @@
+/* 2026-11-22：資訊區整塊收在一顆按鈕下；各段樣式統一（段落標題、分隔線、按鈕尺寸） */
+/* 2026-12-03：按鈕移到狀態列（價格、規格外標籤同一排右邊）；資訊區用 .is-open 開合 */
+.edge-info.is-empty, .edge-info > .is-hidden { display: none; }
+.edge-status .edge-info-btns { display: inline-flex; gap: 6px; flex-shrink: 0; }
+.edge-status .edge-info-btn { flex-shrink: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; height: auto;
+  padding: 2px 10px; border-radius: 6px; font-size: 12px; font-weight: 600; box-shadow: none;
+  background: var(--interactive-normal); color: var(--text-normal); border: 1px solid var(--background-modifier-border); }
+.edge-status .edge-info-btn::before { content: '▸'; color: var(--text-muted); }
+.edge-status .edge-info-btn.is-open::before { content: '▾'; }
+
+/* 四段一致：同字級、同分隔線；段內第二層收合（策略說明、距離進場）同一種 summary 樣式 */
+.edge-info > div:not(.is-hidden):not(:empty) ~ div:not(.is-hidden):not(:empty) { border-top: 1px solid var(--background-modifier-border); margin-top: 4px; padding-top: 4px; }
+.edge-info .edge-stratdoc { margin: 0; padding: 0; border: none; border-radius: 0; font-size: 12px; }
+.edge-info .edge-stratdoc-title { font-weight: 600; margin-bottom: 2px; }
+.edge-info .edge-fold > summary { cursor: pointer; color: var(--text-muted); font-size: 12px; font-weight: 600; }
+.edge-info .edge-acct { border-top: none; margin-top: 0; padding-top: 0; }
+.edge-info .edge-ai { border-top: none; margin-top: 0; padding-top: 0; }
+.edge-info .edge-ai-head button, .edge-info .edge-line button { font-size: 12px; padding: 2px 10px; height: auto; }
+
+/* 訊號分頁：結單盈虧靠右 */
+.edge-ev-pnl { justify-self: end; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; }
+.edge-ev-pnl.pos { color: var(--color-green, #26a69a); }
+.edge-ev-pnl.neg { color: var(--color-red, #ef5350); }
+.edge-ev-pnl small { margin-left: 4px; font-weight: 400; color: var(--text-muted); font-size: 11px; }

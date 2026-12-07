@@ -1,0 +1,62 @@
+.edge-root { display: flex; flex-direction: column; gap: 6px; padding: 8px !important; }
+.edge-root > * { flex-shrink: 0; } /* 面板比視窗高時，別把狀態列壓成 0 高 */
+.edge-top { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.edge-top { position: relative; }
+.edge-top select, .edge-top input { font-size: 13px; height: 30px; }
+.edge-status { font-size: 12px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.edge-px { font-size: 15px; }
+.edge-fresh { margin-left: auto; font-size: 11px; }
+.edge-fresh.is-stale { color: var(--text-warning, #e0a400); font-weight: 600; }
+.edge-badge { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px; margin-left: auto; letter-spacing: 0.5px; }
+.edge-badge.m-live { background: #d32f2f; color: #fff; }
+.edge-badge.m-testnet { background: #f0b90b; color: #222; }
+.edge-badge.m-none { background: var(--background-modifier-border); color: var(--text-muted); }
+.edge-info { font-size: 12px; display: flex; flex-direction: column; gap: 1px; padding: 6px 8px; border-radius: 6px; background: var(--background-secondary); }
+.edge-line { color: var(--text-normal); display: flex; flex-wrap: wrap; align-items: center; gap: 2px; }
+.edge-line button { margin-left: auto; font-size: 12px; padding: 2px 10px; }
+.edge-cond { color: var(--text-muted); }
+.edge-cond.ok .edge-mark { color: #26a69a; } .edge-cond.no .edge-mark { color: #ef5350; }
+.edge-mark { display: inline-block; width: 1.2em; font-weight: 700; }
+.edge-hint { color: var(--text-accent, #8ab4f8); margin-top: 2px; }
+.edge-acct { border-top: 1px dashed var(--background-modifier-border); margin-top: 4px; padding-top: 4px; }
+.edge-need { color: #f0b90b; font-weight: 600; } .edge-ok { color: #26a69a; }
+.edge-px { font-weight: 600; color: var(--text-normal); }
+.edge-chart { width: 100%; height: 52vh; min-height: 260px; position: relative; touch-action: pan-y; }
+.edge-chart.edge-tv { display: flex; flex-direction: column; border-radius: 6px; overflow: hidden; }
+.edge-block .edge-chart { height: 320px; }
+.edge-block { border: 1px solid var(--background-modifier-border); border-radius: 8px; padding: 6px; margin: 6px 0; }
+.edge-legend { display: flex; flex-wrap: wrap; gap: 4px; }
+.edge-chip { font-size: 11px; padding: 2px 8px; border-radius: 10px; border: 1px solid var(--background-modifier-border); cursor: pointer; user-select: none; display: inline-flex; align-items: center; gap: 4px; }
+.edge-chip.off { opacity: 0.4; text-decoration: line-through; }
+.edge-chip .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.edge-chip .dot.band { border-radius: 2px; width: 10px; }
+.edge-tabs { display: flex; gap: 4px; }
+.edge-tabs button { flex: 1; font-size: 13px; }
+.edge-tabs button.is-active, .edge-seg button.is-active { background: var(--interactive-accent); color: var(--text-on-accent); }
+.edge-panel { display: flex; flex-direction: column; gap: 4px; font-size: 13px; padding-bottom: 40px; }
+.edge-title { font-weight: 600; margin-top: 6px; }
+.edge-muted { color: var(--text-muted); font-size: 12px; }
+.edge-danger { color: var(--text-error); font-weight: 600; font-size: 12px; }
+.edge-ev { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 4px 0; border-bottom: 1px solid var(--background-modifier-border); }
+.edge-ev button { margin-left: auto; font-size: 12px; padding: 2px 10px; }
+.edge-ev-t { color: var(--text-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.edge-ev-k { font-weight: 600; }
+.edge-ev1 { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto; flex-wrap: nowrap; gap: 8px; }
+.edge-ev1 .edge-ev-d { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+.edge-ev1 button { margin-left: 0; }
+.k-entry { color: #26a69a; } .k-exit { color: #ab47bc; } .k-stop { color: #ff6d00; } .k-target { color: #42a5f5; }
+.edge-form { display: flex; flex-direction: column; gap: 6px; }
+.edge-frow { display: flex; align-items: center; gap: 8px; }
+.edge-frow > span { width: 4.5em; color: var(--text-muted); }
+.edge-frow input[type=number] { flex: 1; font-size: 15px; height: 34px; }
+.edge-seg { display: flex; gap: 4px; flex: 1; }
+.edge-seg button { flex: 1; }
+.edge-preview { font-size: 12px; padding: 6px; border-radius: 6px; background: var(--background-secondary); }
+.edge-send { height: 40px; font-size: 15px; }
+.edge-confirm .edge-row { display: flex; gap: 8px; margin-top: 12px; }
+.edge-confirm .edge-row button { flex: 1; height: 38px; }
+
+/* 資訊區：四個固定子容器（策略說明／影子／真錢／AI）；內部排版同原本的單一容器 */
+.edge-info > div { display: flex; flex-direction: column; gap: 1px; }
+.edge-info > div:empty { display: none; }
+.edge-offspec { flex-shrink: 0; white-space: nowrap; font-size: 11px; color: var(--text-warning, #e0a400); border: 1px solid currentColor; border-radius: 4px; padding: 0 4px; }

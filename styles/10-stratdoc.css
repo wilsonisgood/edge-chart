@@ -1,0 +1,7 @@
+.edge-stratdoc { margin: 4px 0; padding: 4px 8px; border: 1px solid var(--background-modifier-border); border-radius: 6px; font-size: 0.85em; }
+.edge-stratdoc > summary { cursor: pointer; font-weight: 600; }
+.edge-stratdoc dl { margin: 6px 0 2px; display: grid; grid-template-columns: max-content 1fr; gap: 3px 10px; }
+.edge-stratdoc dt { color: var(--text-muted); white-space: nowrap; }
+.edge-stratdoc dd { margin: 0; line-height: 1.45; }
+.edge-stratdoc .edge-src { margin-left: 6px; padding: 0 5px; border-radius: 8px; font-size: 0.85em; border: 1px solid var(--background-modifier-border); color: var(--text-muted); white-space: nowrap; }
+.edge-stratdoc .edge-src.spec { color: var(--text-accent); border-color: var(--text-accent); }

@@ -1,0 +1,8 @@
+/* T2 影子區塊 */
+.edge-fold { margin: 2px 0; }
+.edge-fold > summary { cursor: pointer; color: var(--text-muted); font-size: 12px; }
+.edge-fold[open] > summary { margin-bottom: 2px; }
+.edge-sh-pos { display: flex; flex-direction: column; gap: 2px; }
+.edge-sh-pos .edge-fold { padding-left: 4px; border-left: 2px solid var(--background-modifier-border); }
+.edge-sh-size { font-weight: 600; }
+.edge-bad { color: #ef5350; }

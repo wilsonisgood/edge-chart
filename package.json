@@ -1,0 +1,14 @@
+{
+  "name": "obsidian-edge-chart",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "install-vault": "node esbuild.config.mjs --install"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.2",
+    "lightweight-charts": "4.2.3"
+  }
+}

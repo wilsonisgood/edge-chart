@@ -1,0 +1,3 @@
+/* 即時串流狀態：live＝綠點「即時」；connecting／down＝沿用「更新 N 秒前」改黃 */
+.edge-fresh.is-live { color: var(--color-green, #26a69a); font-weight: 600; }
+.edge-fresh.is-feed-warn { color: var(--text-warning, #e0a400); }

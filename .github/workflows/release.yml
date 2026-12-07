@@ -1,0 +1,19 @@
+# 推 tag（例 0.2.0，要和 manifest.json 的 version 一樣）⇒ build ⇒ 建 GitHub Release 附 main.js／manifest.json／styles.css（BRAT 從這裡裝）
+name: release
+on:
+  push:
+    tags: ['*']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm ci && npm run build
+      - name: check tag == manifest version
+        run: test "$(node -p "require('./manifest.json').version")" = "${GITHUB_REF_NAME}"
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release create "$GITHUB_REF_NAME" dist/main.js dist/manifest.json dist/styles.css --title "$GITHUB_REF_NAME" --notes "Edge Chart $GITHUB_REF_NAME"

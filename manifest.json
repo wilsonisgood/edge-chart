@@ -1,0 +1,9 @@
+{
+  "id": "edge-chart",
+  "name": "Edge Chart",
+  "version": "0.2.0",
+  "minAppVersion": "1.4.0",
+  "description": "edge-core 策略疊加 K 線圖＋Binance UM 下單（桌面與 iPhone）。",
+  "author": "edge-core",
+  "isDesktopOnly": false
+}

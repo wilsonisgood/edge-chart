@@ -1,0 +1,10 @@
+/* T7：AI 評估區塊 */
+.edge-ai { margin-top: 6px; border-top: 1px solid var(--background-modifier-border); padding-top: 6px; }
+.edge-ai-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.edge-ai-head .edge-muted { font-size: 12px; }
+.edge-ai-hint { font-size: 12px; margin-top: 2px; }
+.edge-ai-err { margin-top: 4px; }
+.edge-ai-meta { font-size: 12px; margin-top: 6px; }
+.edge-ai-out { margin-top: 4px; font-size: 13px; line-height: 1.5; user-select: text; }
+.edge-ai-out ul, .edge-ai-out ol { padding-left: 20px; margin: 4px 0; }
+.edge-ai-out p { margin: 4px 0; }

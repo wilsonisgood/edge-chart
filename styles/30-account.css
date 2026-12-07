@@ -1,0 +1,9 @@
+/* T3：真錢區塊（依策略分組的全部部位） */
+.edge-acct-grp { margin-top: 4px; }
+.edge-acct-grp-h { font-weight: 600; margin-top: 4px; }
+.edge-acct-grp-h .edge-muted { font-weight: 400; margin-left: 6px; }
+.edge-acct-row { padding: 2px 0 2px 8px; border-left: 2px solid var(--background-modifier-border); margin: 2px 0; }
+.edge-acct-row .edge-acct-sub { font-size: 12px; }
+.edge-acct-row .edge-acct-sub.edge-danger { font-weight: 600; }
+.edge-pos-up { color: #26a69a; } .edge-pos-dn { color: #ef5350; }
+.edge-strat-tag { font-size: 11px; padding: 0 6px; border-radius: 8px; background: var(--background-modifier-border); margin-left: 4px; }

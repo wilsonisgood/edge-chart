@@ -1,0 +1,27 @@
+/* TradingView 樣式：工具列（標的搜尋、週期按鈕）、圖表各格、左上 OHLC 列 */
+.edge-sym-btn { display: inline-flex; align-items: center; justify-content: center; height: 30px; min-width: 64px; padding: 0 12px; font-weight: 700; font-size: 15px; letter-spacing: 0.3px; color: var(--text-normal); cursor: pointer; }
+.edge-tfs { display: inline-flex; gap: 0; border: 1px solid var(--background-modifier-border); border-radius: 6px; overflow: hidden; }
+.edge-tfs button { height: 28px; min-width: 34px; padding: 0 8px; font-size: 13px; border: none; border-radius: 0; box-shadow: none; background: transparent; color: var(--text-muted); cursor: pointer; }
+.edge-tfs button + button { border-left: 1px solid var(--background-modifier-border); }
+.edge-tfs button.is-active { color: var(--text-normal); background: var(--background-modifier-hover, rgba(127,127,127,0.18)); font-weight: 700; }
+.edge-reload { height: 30px; }
+.edge-sym-pop { position: absolute; top: 34px; left: 0; z-index: 30; width: min(320px, 92vw); max-height: 60vh; display: flex; flex-direction: column; gap: 6px; padding: 8px;
+  background: var(--background-primary); border: 1px solid var(--background-modifier-border); border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.35); }
+.edge-sym-pop input { width: 100%; height: 32px; font-size: 14px; text-transform: uppercase; }
+.edge-sym-list { overflow-y: auto; display: flex; flex-direction: column; }
+.edge-sym-row { display: flex; align-items: baseline; gap: 10px; padding: 7px 8px; border-radius: 6px; cursor: pointer; }
+.edge-sym-row:hover, .edge-sym-row.is-hot { background: var(--background-modifier-hover, rgba(127,127,127,0.18)); }
+.edge-sym-row.is-cur .edge-sym-row-name::after { content: ' ✓'; color: var(--interactive-accent); }
+.edge-sym-row-name { font-weight: 700; min-width: 5.5em; }
+.edge-sym-row-desc, .edge-sym-empty { font-size: 11px; color: var(--text-muted); }
+.edge-sym-empty { padding: 6px 8px; }
+
+.edge-pane { position: relative; min-height: 0; }
+.edge-pane-main { flex: 1 1 auto; }
+.edge-pane-sub { flex: 0 0 22%; border-top: 1px solid rgba(127,127,127,0.28); }
+.edge-ohlc { position: absolute; top: 6px; left: 8px; right: 80px; z-index: 3; pointer-events: none; display: flex; flex-wrap: wrap; gap: 2px 8px; align-items: baseline;
+  font: 12px -apple-system, BlinkMacSystemFont, "Trebuchet MS", Roboto, Ubuntu, sans-serif; font-variant-numeric: tabular-nums; color: #d1d4dc; }
+body.theme-light .edge-ohlc { color: #131722; }
+.edge-ohlc-sym { font-weight: 600; font-size: 13px; margin-right: 4px; }
+.edge-ohlc-kv i { font-style: normal; opacity: 0.8; margin-right: 2px; }
+.edge-ohlc b { font-weight: 400; }
